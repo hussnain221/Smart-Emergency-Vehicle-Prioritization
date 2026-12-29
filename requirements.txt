@@ -1,0 +1,8 @@
+# Core simulation, validation, and testing dependencies
+PyYAML==6.0.5
+pytest==9.2.0
+ruff==0.17.8
+pydantic==2.14.4
+eclipse-sumo==1.29.0
+traci==1.29.0
+sumolib==1.29.0

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.local
+
+# Experiment outputs and logs
+data/runs/*
+!data/runs/.gitkeep
+data/reports/*
+!data/reports/.gitkeep
+*.log
+
+# SUMO temporary outputs
+*.tripinfo.xml
+*.summary.xml
+*.queue.xml
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local notes / build prompts / agent folders (excluded from remote)
+prompts.md
+PROJECT_ARCHITECTURE.md
+.agents/
+.claude/
+research_paper_data.zip
+*.docx

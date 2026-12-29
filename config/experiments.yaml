@@ -1,0 +1,14 @@
+# Batch experiment matrix configuration
+experiment_name: baseline_comparison
+horizon_s: 300.0
+decision_interval_s: 5.0
+seeds: [42, 43, 44, 45, 46]
+strategies:
+  - fixed_time
+  - rule_based
+  - llm_assisted
+scenarios:
+  - baseline_no_emergency
+  - single_ambulance
+  - competing_emergencies
+  - heavy_traffic_emergency

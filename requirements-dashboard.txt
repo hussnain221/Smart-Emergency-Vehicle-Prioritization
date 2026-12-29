@@ -1,0 +1,2 @@
+# Optional read-only dashboard dependency (core simulation works without this).
+streamlit==1.69.0

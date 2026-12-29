@@ -1,0 +1,28 @@
+{
+  "scenario_name": "single_ambulance",
+  "traffic_profile": "medium",
+  "seed": 42,
+  "horizon_s": 600.0,
+  "normal_vehicle_count": 162,
+  "emergency_vehicle_count": 1,
+  "emergency_vehicles": [
+    {
+      "vehicle_id": "amb_1",
+      "vehicle_type": "ambulance",
+      "severity": 5,
+      "depart_s": 30.0,
+      "origin_edge": "left0A0",
+      "destination_edge": "C1right1",
+      "route_edges": [
+        "left0A0",
+        "A0A1",
+        "A1B1",
+        "B1C1",
+        "C1right1"
+      ]
+    }
+  ],
+  "route_file": "simulation/routes/single_ambulance_seed42.rou.xml",
+  "headless_sumocfg": "simulation/scenarios/single_ambulance_headless.sumocfg",
+  "gui_sumocfg": "simulation/scenarios/single_ambulance_gui.sumocfg"
+}

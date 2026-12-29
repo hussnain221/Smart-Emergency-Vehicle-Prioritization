@@ -1,0 +1,501 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+    <vType id="passenger_car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5.0" minGap="2.5" maxSpeed="13.89" guiShape="passenger" color="0.2,0.55,0.9" />
+    <vType id="ambulance" vClass="emergency" accel="3.2" decel="5.0" sigma="0.2" length="6.5" minGap="2.0" maxSpeed="19.44" speedFactor="1.2" guiShape="emergency" color="1,0.1,0.1" />
+    <vType id="fire_truck" vClass="emergency" accel="2.4" decel="4.2" sigma="0.2" length="9.5" minGap="2.5" maxSpeed="16.67" speedFactor="1.1" guiShape="firebrigade" color="1,0.45,0" />
+    <vehicle id="veh_0066" type="passenger_car" depart="1.75" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0149" type="passenger_car" depart="5.03" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0005" type="passenger_car" depart="17.16" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0140" type="passenger_car" depart="21.46" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0025" type="passenger_car" depart="24.75" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="amb_1" type="ambulance" depart="30.00" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0132" type="passenger_car" depart="30.87" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0097" type="passenger_car" depart="31.79" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0131" type="passenger_car" depart="32.92" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0093" type="passenger_car" depart="34.57" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0136" type="passenger_car" depart="37.00" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0099" type="passenger_car" depart="38.26" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0096" type="passenger_car" depart="38.34" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0151" type="passenger_car" depart="39.56" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0021" type="passenger_car" depart="42.55" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0135" type="passenger_car" depart="43.26" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="amb_2" type="ambulance" depart="45.00" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0080" type="passenger_car" depart="46.25" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0004" type="passenger_car" depart="46.95" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="fire_1" type="fire_truck" depart="50.00" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0017" type="passenger_car" depart="52.23" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0117" type="passenger_car" depart="52.87" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0110" type="passenger_car" depart="53.15" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0016" type="passenger_car" depart="55.19" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0076" type="passenger_car" depart="60.41" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0092" type="passenger_car" depart="65.34" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0020" type="passenger_car" depart="67.41" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0146" type="passenger_car" depart="70.67" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0048" type="passenger_car" depart="75.40" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0055" type="passenger_car" depart="82.53" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0128" type="passenger_car" depart="83.59" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0134" type="passenger_car" depart="85.01" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0030" type="passenger_car" depart="87.83" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0084" type="passenger_car" depart="89.17" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0120" type="passenger_car" depart="89.81" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0105" type="passenger_car" depart="102.82" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0008" type="passenger_car" depart="107.37" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0088" type="passenger_car" depart="108.62" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0031" type="passenger_car" depart="113.13" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0045" type="passenger_car" depart="114.82" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0101" type="passenger_car" depart="115.69" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0129" type="passenger_car" depart="117.56" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0006" type="passenger_car" depart="118.06" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0010" type="passenger_car" depart="119.04" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0002" type="passenger_car" depart="120.53" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0040" type="passenger_car" depart="123.69" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0145" type="passenger_car" depart="128.89" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0078" type="passenger_car" depart="129.30" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0139" type="passenger_car" depart="132.96" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0112" type="passenger_car" depart="134.27" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0124" type="passenger_car" depart="143.21" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0042" type="passenger_car" depart="144.58" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0014" type="passenger_car" depart="150.05" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0011" type="passenger_car" depart="150.22" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0100" type="passenger_car" depart="150.38" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0155" type="passenger_car" depart="153.89" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0125" type="passenger_car" depart="154.03" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0147" type="passenger_car" depart="162.00" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0075" type="passenger_car" depart="175.04" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0064" type="passenger_car" depart="183.69" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0072" type="passenger_car" depart="201.91" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0123" type="passenger_car" depart="204.65" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0028" type="passenger_car" depart="205.27" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0058" type="passenger_car" depart="206.07" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0046" type="passenger_car" depart="213.64" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0089" type="passenger_car" depart="215.46" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0051" type="passenger_car" depart="215.68" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0138" type="passenger_car" depart="218.04" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0141" type="passenger_car" depart="226.38" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0114" type="passenger_car" depart="227.82" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0107" type="passenger_car" depart="228.73" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0050" type="passenger_car" depart="231.35" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0065" type="passenger_car" depart="234.77" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0116" type="passenger_car" depart="239.29" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0047" type="passenger_car" depart="247.78" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0036" type="passenger_car" depart="249.62" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0115" type="passenger_car" depart="249.82" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0133" type="passenger_car" depart="257.47" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0121" type="passenger_car" depart="259.93" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0152" type="passenger_car" depart="273.18" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0068" type="passenger_car" depart="274.15" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0053" type="passenger_car" depart="275.14" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0158" type="passenger_car" depart="285.63" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0059" type="passenger_car" depart="285.72" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0113" type="passenger_car" depart="289.59" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0049" type="passenger_car" depart="291.05" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0073" type="passenger_car" depart="291.26" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0142" type="passenger_car" depart="305.22" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0103" type="passenger_car" depart="311.15" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0024" type="passenger_car" depart="311.77" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0130" type="passenger_car" depart="312.76" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0094" type="passenger_car" depart="317.69" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0095" type="passenger_car" depart="317.76" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0057" type="passenger_car" depart="322.06" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0007" type="passenger_car" depart="325.09" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0018" type="passenger_car" depart="326.01" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0071" type="passenger_car" depart="328.84" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0157" type="passenger_car" depart="330.31" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0034" type="passenger_car" depart="342.89" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0029" type="passenger_car" depart="343.27" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0000" type="passenger_car" depart="345.29" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0033" type="passenger_car" depart="349.94" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0090" type="passenger_car" depart="350.93" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0106" type="passenger_car" depart="355.85" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0083" type="passenger_car" depart="356.27" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0127" type="passenger_car" depart="357.41" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0144" type="passenger_car" depart="361.65" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0109" type="passenger_car" depart="363.62" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0137" type="passenger_car" depart="364.61" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0003" type="passenger_car" depart="365.42" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0061" type="passenger_car" depart="367.35" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0062" type="passenger_car" depart="368.12" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0039" type="passenger_car" depart="369.69" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0038" type="passenger_car" depart="371.61" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0013" type="passenger_car" depart="377.00" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0009" type="passenger_car" depart="378.72" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0032" type="passenger_car" depart="378.98" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0102" type="passenger_car" depart="390.61" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0111" type="passenger_car" depart="393.24" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0035" type="passenger_car" depart="393.73" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0019" type="passenger_car" depart="394.06" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0001" type="passenger_car" depart="400.44" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0063" type="passenger_car" depart="405.47" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0087" type="passenger_car" depart="407.84" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0054" type="passenger_car" depart="408.12" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0012" type="passenger_car" depart="409.76" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0082" type="passenger_car" depart="413.55" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0026" type="passenger_car" depart="417.46" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0104" type="passenger_car" depart="423.69" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0056" type="passenger_car" depart="427.72" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0041" type="passenger_car" depart="434.72" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0081" type="passenger_car" depart="440.65" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0bottom2" />
+    </vehicle>
+    <vehicle id="veh_0159" type="passenger_car" depart="441.24" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0022" type="passenger_car" depart="447.88" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0156" type="passenger_car" depart="450.22" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0070" type="passenger_car" depart="454.50" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0027" type="passenger_car" depart="461.87" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0060" type="passenger_car" depart="464.82" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0108" type="passenger_car" depart="466.47" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0069" type="passenger_car" depart="470.08" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0085" type="passenger_car" depart="471.11" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0044" type="passenger_car" depart="473.24" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0079" type="passenger_car" depart="474.13" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0077" type="passenger_car" depart="474.51" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0154" type="passenger_car" depart="474.81" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0A1 A1left1" />
+    </vehicle>
+    <vehicle id="veh_0023" type="passenger_car" depart="478.14" departLane="best" departSpeed="max">
+        <route edges="right0C0 C0B0 B0A0 A0left0" />
+    </vehicle>
+    <vehicle id="veh_0091" type="passenger_car" depart="485.79" departLane="best" departSpeed="max">
+        <route edges="right1C1 C1B1 B1A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0122" type="passenger_car" depart="487.32" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0098" type="passenger_car" depart="488.93" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0043" type="passenger_car" depart="493.09" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0074" type="passenger_car" depart="495.99" departLane="best" departSpeed="max">
+        <route edges="top1B1 B1B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0148" type="passenger_car" depart="501.67" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0160" type="passenger_car" depart="503.15" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1top1" />
+    </vehicle>
+    <vehicle id="veh_0153" type="passenger_car" depart="503.96" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0143" type="passenger_car" depart="504.74" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0161" type="passenger_car" depart="507.02" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0015" type="passenger_car" depart="516.90" departLane="best" departSpeed="max">
+        <route edges="left1A1 A1B1 B1C1 C1right1" />
+    </vehicle>
+    <vehicle id="veh_0126" type="passenger_car" depart="516.95" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0086" type="passenger_car" depart="520.76" departLane="best" departSpeed="max">
+        <route edges="top0A1 A1A0 A0B0 B0C0 C0right0" />
+    </vehicle>
+    <vehicle id="veh_0119" type="passenger_car" depart="523.26" departLane="best" departSpeed="max">
+        <route edges="left0A0 A0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0067" type="passenger_car" depart="524.82" departLane="best" departSpeed="max">
+        <route edges="bottom2C0 C0B0 B0bottom1" />
+    </vehicle>
+    <vehicle id="veh_0037" type="passenger_car" depart="534.34" departLane="best" departSpeed="max">
+        <route edges="top2C1 C1B1 B1A1 A1A0 A0bottom0" />
+    </vehicle>
+    <vehicle id="veh_0052" type="passenger_car" depart="538.56" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0B1 B1C1 C1top2" />
+    </vehicle>
+    <vehicle id="veh_0150" type="passenger_car" depart="539.17" departLane="best" departSpeed="max">
+        <route edges="bottom1B0 B0A0 A0A1 A1top0" />
+    </vehicle>
+    <vehicle id="veh_0118" type="passenger_car" depart="539.61" departLane="best" departSpeed="max">
+        <route edges="bottom0A0 A0A1 A1left1" />
+    </vehicle>
+</routes>

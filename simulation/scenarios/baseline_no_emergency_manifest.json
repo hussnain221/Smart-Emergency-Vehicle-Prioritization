@@ -1,0 +1,12 @@
+{
+  "scenario_name": "baseline_no_emergency",
+  "traffic_profile": "medium",
+  "seed": 42,
+  "horizon_s": 600.0,
+  "normal_vehicle_count": 162,
+  "emergency_vehicle_count": 0,
+  "emergency_vehicles": [],
+  "route_file": "simulation/routes/baseline_no_emergency_seed42.rou.xml",
+  "headless_sumocfg": "simulation/scenarios/baseline_no_emergency_headless.sumocfg",
+  "gui_sumocfg": "simulation/scenarios/baseline_no_emergency_gui.sumocfg"
+}

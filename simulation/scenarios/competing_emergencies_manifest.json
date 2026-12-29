@@ -1,0 +1,56 @@
+{
+  "scenario_name": "competing_emergencies",
+  "traffic_profile": "medium",
+  "seed": 42,
+  "horizon_s": 600.0,
+  "normal_vehicle_count": 162,
+  "emergency_vehicle_count": 3,
+  "emergency_vehicles": [
+    {
+      "vehicle_id": "amb_1",
+      "vehicle_type": "ambulance",
+      "severity": 5,
+      "depart_s": 30.0,
+      "origin_edge": "left0A0",
+      "destination_edge": "C1right1",
+      "route_edges": [
+        "left0A0",
+        "A0A1",
+        "A1B1",
+        "B1C1",
+        "C1right1"
+      ]
+    },
+    {
+      "vehicle_id": "amb_2",
+      "vehicle_type": "ambulance",
+      "severity": 4,
+      "depart_s": 45.0,
+      "origin_edge": "top1B1",
+      "destination_edge": "B0bottom1",
+      "route_edges": [
+        "top1B1",
+        "B1B0",
+        "B0bottom1"
+      ]
+    },
+    {
+      "vehicle_id": "fire_1",
+      "vehicle_type": "fire_truck",
+      "severity": 5,
+      "depart_s": 50.0,
+      "origin_edge": "bottom0A0",
+      "destination_edge": "C1top2",
+      "route_edges": [
+        "bottom0A0",
+        "A0A1",
+        "A1B1",
+        "B1C1",
+        "C1top2"
+      ]
+    }
+  ],
+  "route_file": "simulation/routes/competing_emergencies_seed42.rou.xml",
+  "headless_sumocfg": "simulation/scenarios/competing_emergencies_headless.sumocfg",
+  "gui_sumocfg": "simulation/scenarios/competing_emergencies_gui.sumocfg"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0.0",
+  "kb_version": "1.0.0",
+  "description": "Deterministic signal safety rules and legal phase transitions derived from urban_grid_2x3.net.xml.",
+  "global_constraints": {
+    "min_green_s": 8.0,
+    "max_green_s": 55.0,
+    "yellow_clearance_s": 3.0,
+    "all_red_clearance_s": 2.0,
+    "max_preemption_duration_s": 35.0,
+    "min_action_duration_s": 3.0,
+    "max_action_duration_s": 55.0,
+    "downstream_spillback_occupancy_pct": 85.0,
+    "downstream_spillback_halting_threshold": 12,
+    "snapshot_freshness_limit_s": 5.0
+  },
+  "phase_roles": {
+    "0": "green_ns",
+    "1": "yellow_ns",
+    "2": "all_red_to_ew",
+    "3": "green_ew",
+    "4": "yellow_ew",
+    "5": "all_red_to_ns"
+  },
+  "legal_transitions": {
+    "0": [0, 1],
+    "1": [2],
+    "2": [3],
+    "3": [3, 4],
+    "4": [5],
+    "5": [0]
+  },
+  "clearance_phases": [1, 2, 4, 5],
+  "green_phases": [0, 3],
+  "intersections": {
+    "A0": { "program_id": "0", "phase_count": 6 },
+    "A1": { "program_id": "0", "phase_count": 6 },
+    "B0": { "program_id": "0", "phase_count": 6 },
+    "B1": { "program_id": "0", "phase_count": 6 },
+    "C0": { "program_id": "0", "phase_count": 6 },
+    "C1": { "program_id": "0", "phase_count": 6 }
+  }
+}

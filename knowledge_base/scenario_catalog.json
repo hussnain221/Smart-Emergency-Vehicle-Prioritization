@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0.0",
+  "kb_version": "1.0.0",
+  "description": "Catalog of reproducible experiment scenarios for baseline and LLM-assisted evaluation.",
+  "scenarios": [
+    {
+      "scenario_id": "baseline_no_emergency",
+      "description": "Normal medium traffic with zero emergency vehicles.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "single_ambulance",
+      "description": "One critical ambulance requesting priority across the grid.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C1right1" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "two_ambulances_disjoint",
+      "description": "Two simultaneous ambulances approaching different intersections.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C0right0" },
+        { "vehicle_id": "amb_2", "vtype_id": "ambulance", "severity": 5, "depart_s": 32.0, "origin_edge": "left1A1", "destination_edge": "C1right1" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "competing_emergencies",
+      "description": "Two ambulances and one fire truck with competing requests across shared intersections.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C1right1" },
+        { "vehicle_id": "amb_2", "vtype_id": "ambulance", "severity": 4, "depart_s": 45.0, "origin_edge": "top1B1", "destination_edge": "B0bottom1" },
+        { "vehicle_id": "fire_1", "vtype_id": "fire_truck", "severity": 5, "depart_s": 50.0, "origin_edge": "bottom0A0", "destination_edge": "C1top2" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "mixed_severity_eta",
+      "description": "Different severity levels (2, 4, 5) and staggered ETAs.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_low", "vtype_id": "ambulance", "severity": 2, "depart_s": 25.0, "origin_edge": "bottom1B0", "destination_edge": "B1top1" },
+        { "vehicle_id": "amb_high", "vtype_id": "ambulance", "severity": 4, "depart_s": 35.0, "origin_edge": "left0A0", "destination_edge": "C0right0" },
+        { "vehicle_id": "fire_crit", "vtype_id": "fire_truck", "severity": 5, "depart_s": 40.0, "origin_edge": "top0A1", "destination_edge": "A0bottom0" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "heavy_traffic_emergency",
+      "description": "Heavy urban traffic with long queues and competing emergency vehicles.",
+      "traffic_profile": "heavy",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C1right1" },
+        { "vehicle_id": "amb_2", "vtype_id": "ambulance", "severity": 4, "depart_s": 45.0, "origin_edge": "top1B1", "destination_edge": "B0bottom1" },
+        { "vehicle_id": "fire_1", "vtype_id": "fire_truck", "severity": 5, "depart_s": 50.0, "origin_edge": "bottom0A0", "destination_edge": "C1top2" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "light_traffic_emergency",
+      "description": "Light traffic profile with competing emergency vehicles.",
+      "traffic_profile": "light",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C1right1" },
+        { "vehicle_id": "amb_2", "vtype_id": "ambulance", "severity": 4, "depart_s": 45.0, "origin_edge": "top1B1", "destination_edge": "B0bottom1" },
+        { "vehicle_id": "fire_1", "vtype_id": "fire_truck", "severity": 5, "depart_s": 50.0, "origin_edge": "bottom0A0", "destination_edge": "C1top2" }
+      ],
+      "blocked_edges": []
+    },
+    {
+      "scenario_id": "blocked_road_reroute",
+      "description": "Simulated road closure on internal edge A0B0 requiring route feasibility check.",
+      "traffic_profile": "medium",
+      "horizon_s": 600.0,
+      "emergency_vehicles": [
+        { "vehicle_id": "amb_1", "vtype_id": "ambulance", "severity": 5, "depart_s": 30.0, "origin_edge": "left0A0", "destination_edge": "C1right1" }
+      ],
+      "blocked_edges": ["A0B0"]
+    }
+  ]
+}

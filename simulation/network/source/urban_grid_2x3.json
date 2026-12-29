@@ -1,0 +1,14 @@
+{
+  "network_id": "urban_grid_2x3",
+  "description": "Compact 2x3 urban grid with 6 four-way signalized intersections and 150m fringe approaches.",
+  "grid_x_number": 3,
+  "grid_y_number": 2,
+  "grid_length_meters": 250.0,
+  "attach_length_meters": 150.0,
+  "default_lane_number": 2,
+  "default_speed_mps": 13.89,
+  "tls_cycle_time_seconds": 60,
+  "tls_yellow_time_seconds": 3,
+  "tls_allred_time_seconds": 2,
+  "seed": 42
+}

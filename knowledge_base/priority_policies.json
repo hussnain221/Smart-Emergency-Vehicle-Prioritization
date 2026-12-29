@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0.0",
+  "kb_version": "1.0.0",
+  "description": "Emergency prioritization, fairness, aging, and ordinary-traffic protection policy.",
+  "severity_scale": {
+    "1": { "label": "LOW", "base_weight": 10.0, "description": "Non-urgent medical/support transfer" },
+    "2": { "label": "MODERATE", "base_weight": 25.0, "description": "Standard response" },
+    "3": { "label": "HIGH", "base_weight": 50.0, "description": "Urgent emergency response" },
+    "4": { "label": "URGENT", "base_weight": 75.0, "description": "High-priority ambulance or fire response" },
+    "5": { "label": "CRITICAL", "base_weight": 100.0, "description": "Life-threatening emergency" }
+  },
+  "arbitration_weights": {
+    "severity_multiplier": 1.0,
+    "aging_points_per_second": 1.5,
+    "eta_bonus_max": 25.0,
+    "eta_horizon_s": 60.0,
+    "recently_served_penalty": 15.0,
+    "ordinary_queue_penalty_per_vehicle": 1.0
+  },
+  "fairness": {
+    "starvation_max_wait_s": 45.0,
+    "starvation_boost": 80.0,
+    "tie_break_order": ["priority_score_desc", "severity_desc", "request_time_asc", "request_id_asc"]
+  },
+  "ordinary_traffic_protection": {
+    "max_consecutive_preemptions_per_tls": 2,
+    "recovery_cooldown_s": 10.0,
+    "max_cross_street_queue_before_defer": 18
+  }
+}

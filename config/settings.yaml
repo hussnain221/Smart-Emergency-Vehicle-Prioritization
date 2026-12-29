@@ -1,0 +1,22 @@
+# Simulation and control runtime settings
+project:
+  name: smart-emergency-prioritization
+  mode: simulation_only
+
+simulation:
+  step_length_seconds: 1.0
+  decision_interval_seconds: 5.0
+  default_horizon_seconds: 600.0
+  default_seed: 42
+  use_gui: false
+
+control:
+  default_strategy: rule_based  # fixed_time | rule_based | llm_assisted
+
+paths:
+  network_generated_dir: simulation/network/generated
+  routes_dir: simulation/routes
+  scenarios_dir: simulation/scenarios
+  knowledge_base_dir: knowledge_base
+  runs_dir: data/runs
+  reports_dir: data/reports
